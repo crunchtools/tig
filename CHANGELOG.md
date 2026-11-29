@@ -18,6 +18,10 @@ All notable changes to this project are documented here. The format follows
   opens an issue instead of only warning. A `v*` promote now also refuses an
   image whose `version` label names a different release of this repo.
 
+### Fixed
+
+- pyproject.toml states the released version, so the Ashigaru App can tag the next release.
+
 ## [0.8.1] - 2026-11-11
 
 ### Changed

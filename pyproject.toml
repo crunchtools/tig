@@ -4,7 +4,7 @@
 # need_lock_dep) rather than reporting a pass it never ran.
 [project]
 name = "tig"
-version = "0"
+version = "0.8.1"
 requires-python = ">=3.10"
 dependencies = []
 
